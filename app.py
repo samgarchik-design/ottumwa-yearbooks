@@ -3,7 +3,6 @@
 
 import os, re, time, requests, fitz, pandas as pd
 from bs4 import BeautifulSoup
-from google.colab import widgets
 
 BASE_URL = "https://www.iowaheritage.org"
 COLLECTION_URL = f"{BASE_URL}/items/browse?collection=110&sort_field=Dublin+Core%2CTitle"
