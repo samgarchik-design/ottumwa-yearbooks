@@ -1,6 +1,5 @@
 # @title
 # 1. Install PDF search tools in the cloud session
-!pip install pymupdf beautifulsoup4 requests pandas -q
 
 import os, re, time, requests, fitz, pandas as pd
 from bs4 import BeautifulSoup
