@@ -68,6 +68,5 @@ import shutil
 
 # Make the folder and copy everything
 os.makedirs('/content/drive/MyDrive/Ottumwa_Yearbooks', exist_ok=True)
-!cp -r ./yearbooks/* /content/drive/MyDrive/Ottumwa_Yearbooks/
 
 print("Done copying to Google Drive!")
