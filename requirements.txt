@@ -2,3 +2,5 @@ streamlit
 pymupdf
 pandas
 pillow
+beautifulsoup4
+requests
